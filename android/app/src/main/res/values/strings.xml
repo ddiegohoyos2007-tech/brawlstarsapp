@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Brawl Meta Picks</string>
+    <string name="title_activity_main">Brawl Meta Picks</string>
+    <string name="package_name">com.metapicks.brawl</string>
+    <string name="custom_url_scheme">com.metapicks.brawl</string>
+</resources>

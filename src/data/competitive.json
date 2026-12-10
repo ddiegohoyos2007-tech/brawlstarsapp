@@ -1,0 +1,12 @@
+{
+  "_info": "Pool de mapas competitivos (Liga/Ranked). Rota con cada temporada: edita esta lista cuando cambie. Los nombres deben coincidir con los de Brawlify (en inglés). La app también marca como competitivo cualquier mapa activo de estos modos.",
+  "updated": "2026-12",
+  "maps": {
+    "Gem Grab": ["Hard Rock Mine", "Crystal Arcade", "Double Swoosh", "Undermine", "Gem Fort", "Last Stop"],
+    "Brawl Ball": ["Center Stage", "Pinball Dreams", "Sneaky Fields", "Triple Dribble", "Backyard Bowl", "Super Beach"],
+    "Heist": ["Safe Zone", "Hot Potato", "Kaboom Canyon", "Bridge Too Far"],
+    "Hot Zone": ["Dueling Beetles", "Open Business", "Parallel Plays", "Ring of Fire"],
+    "Knockout": ["Belle's Rock", "Flaring Phoenix", "Out in the Open", "New Horizons", "Goldarm Gulch"],
+    "Bounty": ["Shooting Star", "Hideout", "Layer Cake", "Dry Season"]
+  }
+}
